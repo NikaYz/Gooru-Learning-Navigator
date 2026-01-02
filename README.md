@@ -184,7 +184,7 @@ Response
 ```bash
 
 # Clone the repository
-git clone https://github.com/nikayz/gooru-learning-navigator.git
+git clone https://github.com/NikaYz/Gooru-Learning-Navigator.git
 cd gooru_navigator
 
 # Initialize Virtual Environment
